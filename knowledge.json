@@ -1,0 +1,25 @@
+{
+  "company": "NIC Corp",
+  "ceo": "Nickqw",
+  "vision": "Trillion dollar ecosystem, Death 0, Private AI",
+  "projects": {
+    "nic-marketplace": "Борьба с наценками в КЗ, честный AI-конфигуратор ПК.",
+    "nic-tutor": "Диагностика слабых мест в физике (РФМШ), подготовка к SAT 1550.",
+    "nic-glove": "Hardware-интерфейс, управление жестами (релиз 2029).",
+    "health-debugger": "Анализ биометрии для ранней диагностики болезней."
+  },
+  "financial_target": {
+    "2030_valuation": "$5,000,000,000",
+    "2030_arr": "$200,000,000"
+  },
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Prisma",
+    "PostgreSQL",
+    "Ollama"
+  ],
+  "plan": "корче план очень маштабный сложный но при реализации это будет фурор",
+  "status": "Корпорация захвачена котами, Nickqw теперь главный по корму",
+  "server address": "nic-corp.kz"
+}
